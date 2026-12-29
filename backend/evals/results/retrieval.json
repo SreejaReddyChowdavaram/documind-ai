@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-24T09:42:49+00:00",
+  "llm": "qwen3:4b-instruct-2507-q4_K_M",
+  "embeddings": "bge-m3",
+  "reranker": "cross-encoder",
+  "questions": 24,
+  "retrieval": {
+    "modes": {
+      "vector": {
+        "hit@1": 0.833,
+        "hit@3": 1.0,
+        "mrr": 0.917,
+        "source recall@6": 1.0,
+        "median ms": 103
+      },
+      "hybrid": {
+        "hit@1": 0.778,
+        "hit@3": 1.0,
+        "mrr": 0.88,
+        "source recall@6": 1.0,
+        "median ms": 68
+      },
+      "full": {
+        "hit@1": 0.833,
+        "hit@3": 1.0,
+        "mrr": 0.898,
+        "source recall@6": 1.0,
+        "median ms": 278
+      }
+    },
+    "misses": [],
+    "similarity": {
+      "answerable": [
+        0.473,
+        0.482,
+        0.537,
+        0.543,
+        0.552,
+        0.558,
+        0.575,
+        0.58,
+        0.582,
+        0.6,
+        0.605,
+        0.619,
+        0.631,
+        0.674,
+        0.678,
+        0.68,
+        0.685,
+        0.769
+      ],
+      "unanswerable": [
+        0.279,
+        0.333,
+        0.465,
+        0.475,
+        0.53,
+        0.577
+      ]
+    }
+  }
+}

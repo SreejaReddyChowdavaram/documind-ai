@@ -1,0 +1,10 @@
+# Tools for tests and checks. After a change: uv pip compile --universal requirements-dev.in -o requirements-dev.txt
+-c requirements.txt
+pytest==9.2.0
+pytest-cov==7.1.0
+pytest-xdist==3.9.0
+ruff==0.17.8
+mypy==2.5.0
+moto[server]==5.2.7
+truststore==0.10.5
+aiosmtpd==1.4.6

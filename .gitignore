@@ -1,0 +1,68 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+!docker/no-extra-ca.pem
+docker/extra-ca.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+dist/
+build/
+.next/
+coverage/
+npm-debug.log*
+test-results/
+playwright-report/
+frontend/public/pdfjs/
+
+# AI / ML models and checkpoints
+*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.model
+models/
+checkpoints/
+
+# Databases and local runtime storage
+*.db
+*.sqlite
+*.sqlite3
+data/
+storage/
+uploads/
+user_uploads/
+chroma_db/
+local_data/
+
+# Temporary, editor, and OS files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/

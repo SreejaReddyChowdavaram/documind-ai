@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-29T05:35:02+00:00",
+  "llm": "qwen3:4b-instruct-2507-q4_K_M",
+  "embeddings": "bge-m3",
+  "reranker": "cross-encoder",
+  "questions": 40,
+  "retrieval": {
+    "modes": {
+      "vector": {
+        "hit@1": 0.76,
+        "hit@3": 1.0,
+        "mrr": 0.873,
+        "source recall@6": 1.0,
+        "median ms": 54
+      },
+      "hybrid": {
+        "hit@1": 0.68,
+        "hit@3": 1.0,
+        "mrr": 0.833,
+        "source recall@6": 1.0,
+        "median ms": 66
+      },
+      "full": {
+        "hit@1": 0.72,
+        "hit@3": 1.0,
+        "mrr": 0.84,
+        "source recall@6": 0.98,
+        "median ms": 379
+      }
+    },
+    "misses": [
+      {
+        "mode": "full",
+        "question": "Explain in detail what every section of this report says.",
+        "found": [
+          [
+            "reactor",
+            1
+          ],
+          [
+            "reactor",
+            5
+          ],
+          [
+            "reactor",
+            6
+          ],
+          [
+            "reactor",
+            8
+          ],
+          [
+            "reactor",
+            3
+          ],
+          [
+            "reactor",
+            4
+          ]
+        ]
+      }
+    ],
+    "similarity": {
+      "answerable": [
+        0.328,
+        0.408,
+        0.473,
+        0.474,
+        0.482,
+        0.53,
+        0.537,
+        0.543,
+        0.552,
+        0.558,
+        0.575,
+        0.58,
+        0.582,
+        0.6,
+        0.605,
+        0.607,
+        0.618,
+        0.619,
+        0.623,
+        0.631,
+        0.674,
+        0.678,
+        0.68,
+        0.685,
+        0.769
+      ],
+      "unanswerable": [
+        0.254,
+        0.279,
+        0.333,
+        0.389,
+        0.401,
+        0.418,
+        0.445,
+        0.465,
+        0.475,
+        0.491,
+        0.504,
+        0.506,
+        0.53,
+        0.577,
+        0.603
+      ]
+    }
+  }
+}
